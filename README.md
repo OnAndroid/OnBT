@@ -4,6 +4,8 @@ OnBT 是一个哔哩哔哩电视端第三方客户端，基于开源项目 **BBL
 
 > 本项目不开源，仓库仅用于发布安装包与版本说明。
 
+**[⬇ 下载 OnBT-1.0.0-debug.apk](https://github.com/OnAndroid/OnBT/releases/download/v1.0.0/OnBT-1.0.0-debug.apk)**（19 MB，Android 5.0+，电视 / 手机通用）
+
 ## 版本信息
 
 | 项目 | 值 |
@@ -12,7 +14,7 @@ OnBT 是一个哔哩哔哩电视端第三方客户端，基于开源项目 **BBL
 | 包名 | com.damon.bblab.standalone |
 | 支持系统 | Android 5.0（API 21）及以上 |
 | 适用设备 | Android TV、电视盒子、手机 |
-| 安装包体积 | 约 20 MB |
+| 安装包体积 | 约 19 MB |
 
 ## 功能特性
 
